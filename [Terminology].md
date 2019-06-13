@@ -1,4 +1,4 @@
-# Termonilogy
+# Terminology used in P:s Excel-file
 
 ***
 1. **Q:** what is a 'Sample_Set' ? : 
